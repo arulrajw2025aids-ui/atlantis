@@ -1,0 +1,11 @@
+path: C:/Users/VISHAL/OneDrive/Desktop/Atlantis/backend/data/dataset
+train: images/train
+val: images/val
+
+names:
+  0: shipwreck
+  1: ghost_net
+  2: chemical_container
+  3: metal_debris
+  4: pipeline
+  5: marine_plastic

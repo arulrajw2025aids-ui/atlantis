@@ -1,0 +1,19 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+sqlalchemy==2.0.35
+psycopg2-binary==2.9.9
+geoalchemy2==0.15.2
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-multipart==0.0.9
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+Pillow==10.4.0
+reportlab==4.2.2
+python-dotenv==1.0.1
+faker==29.0.0
+psycopg2-binary==2.9.9
+
+# Optional real-model inference (heavy). Uncomment to enable actual YOLO
+# inference in app/ai/pipeline.py instead of the built-in simulator.
+# ultralytics==8.3.0

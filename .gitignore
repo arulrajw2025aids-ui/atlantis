@@ -31,3 +31,15 @@ frontend/build/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Python virtual environment
+venv/
+.venv/
+backend/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
